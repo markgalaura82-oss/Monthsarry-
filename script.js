@@ -17,14 +17,14 @@ const musicStatus = document.querySelector("#music-status");
 
 const letterParagraphs = [
   "My dearest Baby,",
-  "Happy 20th Monthsary, Babe!",
-  "I still feel lucky to have you in my life. Twenty months may sound like a number, but for me, every month represents countless memories, little moments, laughter, challenges, and reasons to keep choosing you.",
+  "Happy 18th Monthsary, Babe!",
+  "I still feel lucky to have you in my life. Eighteen months may sound like a number, but for me, every month represents countless memories, little moments, laughter, challenges, and reasons to keep choosing you.",
   "One thing that makes me especially happy is that this will be our second Christmas together. I'm grateful that I get to experience another Christmas with you. I hope we continue creating beautiful memories together, celebrating more holidays, and sharing more moments that we will remember for years.",
   "I also know that this year has not been easy. We have lost people who were important to us. I know how much Dignos meant to you, and Jerrold was also someone important to us both. Even though they are no longer here with us, the memories and moments we shared with them will always have a special place in our hearts.",
   "I hope we continue to find strength in one another, especially during difficult days.",
   "Babe, thank you for staying, understanding me, and being part of my life. I may not always find the perfect words to express how much you mean to me, but I hope you never doubt how grateful I am to have you.",
-  "As we celebrate our 20th month together, I wish for more Christmas celebrations, more anniversaries, more adventures, and more years of choosing each other.",
-  "Merry Christmas and Happy 20th Monthsary, my yangi:).",
+  "As we celebrate our 18th month together, I wish for more Christmas celebrations, more anniversaries, more adventures, and more years of choosing each other.",
+  "Merry Christmas and Happy 18th Monthsary, my yangi:).",
   "I love you, Baby.",
   "Always yours,\nMark ❤️"
 ];
